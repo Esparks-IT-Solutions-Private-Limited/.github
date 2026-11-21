@@ -29,6 +29,10 @@
 - Incorporated 22 August 2022 as ESPARKS IT SOLUTIONS PRIVATE LIMITED
 - Certificates and how to verify them: [esparksit.com/certifications](https://www.esparksit.com/certifications)
 
+## Open source
+
+- **[sqlserver-postgres-migration-checks](https://github.com/Esparks-IT-Solutions-Private-Limited/sqlserver-postgres-migration-checks):** a readiness check, least-privilege accounts and a pre-cutover row-count comparison for SQL Server to PostgreSQL migrations.
+
 ## Get in touch
 
 - Projects and enquiries: [contact@esparksit.com](mailto:contact@esparksit.com) or [book a call](https://www.esparksit.com/book)
